@@ -119,7 +119,6 @@ Build a model that decides whether to **raise an alert (1/0) because a brake loc
 
 ## Practicalities
 
-- **Deadline:** 8 December, 23:59 CET at the latest.
 - **Effort**: we ask you to not spend more than a total of 4 hours of work on the assignment. A focused, well-argued submission is better than broad coverage. This facilitates a fair comparison across submissions. If you feel curious about the task and decide to spend a bit more time, we encourage you to share the real time you use to produce the shared results.  
 - **Tools:** use Python and any open-source libraries you like.
 - **AI assistants** are allowed, but be transparent about their use. In the follow-up interview you will walk us through your code and run it live, so make sure you understand everything you submit.
